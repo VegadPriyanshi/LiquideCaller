@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="8dp">
+
+    <!-- Illustration -->
+    <FrameLayout
+        android:id="@+id/onboardingIllustrationContainer"
+        android:layout_width="match_parent"
+        android:layout_height="280dp"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/onboardingIllustration"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:scaleType="fitCenter"
+            android:adjustViewBounds="true"
+            android:contentDescription="Onboarding illustration"
+            android:padding="8dp" />
+
+    </FrameLayout>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/onboardingTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:textColor="@color/text_primary"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:fontFamily="sans"
+        android:lineSpacingExtra="2dp"
+        android:maxLines="2" />
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/onboardingDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:textColor="@color/text_secondary"
+        android:textSize="15sp"
+        android:lineSpacingExtra="4dp"
+        android:maxLines="4" />
+
+    <!-- Flexible Space: Pushes Ad to Bottom -->
+    <View
+        android:id="@+id/onboardingAdSpacer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Native Ad at Bottom -->
+    <FrameLayout
+        android:id="@+id/onboardingNativeAdContainer"
+        android:layout_width="match_parent"
+        android:layout_height="190dp"
+        android:layout_marginTop="4dp"
+        android:visibility="gone" />
+
+</LinearLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.LiquidCaller"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">#7C3AED</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#171717</item>
+
+        <item name="android:windowBackground">#F7F7FA</item>
+
+        <item name="android:statusBarColor">#F7F7FA</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:navigationBarColor">#F7F7FA</item>
+
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:fontFamily">sans</item>
+
+    </style>
+
+    <style name="Theme.LiquidCaller"
+        parent="Base.Theme.LiquidCaller" />
+
+    <!-- Android Default Splash Screen -->
+    <style name="Theme.LiquidCaller.Splash"
+        parent="Theme.SplashScreen">
+
+        <item name="windowSplashScreenBackground">#F7F7FA</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="windowSplashScreenAnimationDuration">500</item>
+        <item name="postSplashScreenTheme">@style/Theme.LiquidCaller</item>
+
+    </style>
+
+</resources>

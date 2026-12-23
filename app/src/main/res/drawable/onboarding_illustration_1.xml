@@ -1,0 +1,76 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+
+    <path
+        android:fillColor="#EDE5FF"
+        android:pathData="M140,12 A128,128 0,1 0,140 268 A128,128 0,1 0,140 12"/>
+
+    <path
+        android:fillColor="#C4B5FD"
+        android:pathData="M42,105 C55,60 105,35 150,55 C190,70 222,112 210,155 C198,205 145,230 95,205 C50,185 25,150 42,105Z"/>
+
+    <!-- Shorter Phone Body -->
+    <path
+        android:fillColor="#171522"
+        android:pathData="M100,55 Q100,46 109,46 L172,46 Q181,46 181,55 L181,225 Q181,234 172,234 L109,234 Q100,234 100,225Z"/>
+
+    <!-- Phone Screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M107,63 L174,63 L174,217 L107,217Z"/>
+
+    <!-- Caller Theme Header -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M107,63 L174,63 L174,125 L107,125Z"/>
+
+    <!-- Profile Avatar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M125,88 A16,16 0,1 0,157 88 A16,16 0,1 0,125 88"/>
+
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M129,88 A12,12 0,1 0,153 88 A12,12 0,1 0,129 88"/>
+
+    <!-- Caller Name -->
+    <path
+        android:fillColor="#171522"
+        android:pathData="M123,140 L158,140 Q162,140 162,144 L162,148 Q162,152 158,152 L123,152 Q119,152 119,148 L119,144 Q119,140 123,140Z"/>
+
+    <!-- Caller Number -->
+    <path
+        android:fillColor="#92909E"
+        android:pathData="M119,160 L162,160 L162,165 L119,165Z"/>
+
+    <!-- Answer Button -->
+    <path
+        android:fillColor="#24B875"
+        android:pathData="M117,187 A13,13 0,1 0,143 187 A13,13 0,1 0,117 187"/>
+
+    <!-- Decline Button -->
+    <path
+        android:fillColor="#E54855"
+        android:pathData="M145,187 A13,13 0,1 0,171 187 A13,13 0,1 0,145 187"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M126,182 L134,192 L138,189 L130,179Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M154,181 L162,193 L166,190 L158,178Z"/>
+
+    <!-- Decorative Elements -->
+    <path
+        android:fillColor="#F5B942"
+        android:pathData="M207,54 A12,12 0,1 0,231 54 A12,12 0,1 0,207 54"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,190 A8,8 0,1 0,66 190 A8,8 0,1 0,50 190"/>
+
+</vector>

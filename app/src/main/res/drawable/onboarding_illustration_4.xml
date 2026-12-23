@@ -1,0 +1,90 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+
+    <path
+        android:fillColor="#EDE5FF"
+        android:pathData="M140,12 A128,128 0,1 0,140 268 A128,128 0,1 0,140 12"/>
+
+    <path
+        android:fillColor="#C4B5FD"
+        android:pathData="M35,110 C50,50 115,35 165,48 C215,60 245,120 220,175 C195,230 115,245 65,205 C30,175 25,145 35,110Z"/>
+
+    <!-- Shorter Phone Body -->
+    <path
+        android:fillColor="#171522"
+        android:pathData="M93,49 Q93,40 102,40 L178,40 Q187,40 187,49 L187,231 Q187,240 178,240 L102,240 Q93,240 93,231Z"/>
+
+    <!-- Phone Screen -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,59 L180,59 L180,221 L100,221Z"/>
+
+    <!-- Header -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M100,59 L180,59 L180,96 L100,96Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M113,70 L167,70 L167,76 L113,76Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M122,82 L158,82 L158,87 L122,87Z"/>
+
+    <!-- Notification Card 1 -->
+    <path
+        android:fillColor="#F0EDF7"
+        android:pathData="M109,105 L171,105 L171,145 L109,145Z"/>
+
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M118,115 L130,115 L130,127 L118,127Z"/>
+
+    <path
+        android:fillColor="#171522"
+        android:pathData="M138,114 L164,114 L164,119 L138,119Z"/>
+
+    <path
+        android:fillColor="#92909E"
+        android:pathData="M138,125 L158,125 L158,130 L138,130Z"/>
+
+    <!-- Notification Card 2 -->
+    <path
+        android:fillColor="#F0EDF7"
+        android:pathData="M109,153 L171,153 L171,193 L109,193Z"/>
+
+    <path
+        android:fillColor="#24B875"
+        android:pathData="M118,165 L130,165 L130,177 L118,177Z"/>
+
+    <path
+        android:fillColor="#171522"
+        android:pathData="M138,164 L164,164 L164,169 L138,169Z"/>
+
+    <path
+        android:fillColor="#92909E"
+        android:pathData="M138,175 L158,175 L158,180 L138,180Z"/>
+
+    <!-- Floating Control Badge -->
+    <path
+        android:fillColor="#7C3AED"
+        android:pathData="M165,190 A25,25 0,1 0,215 190 A25,25 0,1 0,165 190"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M185,176 L190,176 L190,204 L185,204Z"/>
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M174,187 L201,187 L201,192 L174,192Z"/>
+
+    <!-- Decorative Element -->
+    <path
+        android:fillColor="#F5B942"
+        android:pathData="M48,60 A10,10 0,1 0,68 60 A10,10 0,1 0,48 60"/>
+
+</vector>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Main Background -->
+    <color name="app_background">#101014</color>
+
+    <!-- Cards -->
+    <color name="card_background">#202027</color>
+    <color name="card_background_alt">#292333</color>
+
+    <!-- Borders -->
+    <color name="card_stroke">#383842</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D0CED8</color>
+    <color name="text_muted">#92909E</color>
+
+    <!-- Purple Accent -->
+    <color name="accent_purple">#A78BFA</color>
+    <color name="accent_light">#C4B5FD</color>
+
+    <!-- Navigation -->
+    <color name="navigation_background">#202027</color>
+    <color name="navigation_item_background">#292333</color>
+
+    <!-- Category -->
+    <color name="category_unselected">#292333</color>
+
+    <!-- Default Button -->
+    <color name="default_button_background">#292333</color>
+
+    <!-- Switch Colors -->
+    <color name="switch_track_on">#A78BFA</color>
+    <color name="switch_track_off">#494650</color>
+
+    <color name="switch_thumb_on">#FFFFFF</color>
+    <color name="switch_thumb_off">#C9C5D2</color>
+
+    <color name="permission_granted">#4ADE80</color>
+    <color name="permission_denied">#FB7185</color>
+
+</resources>

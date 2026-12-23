@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1015628616248",
+    "project_id": "smartcalender-d4e35",
+    "storage_bucket": "smartcalender-d4e35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015628616248:android:f12156da3b80d89dd60ccd",
+        "android_client_info": {
+          "package_name": "com.liquidcaller.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuNCIQnnx1cchbfBphhnsHLRWwbG25cko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015628616248:android:8a77d741e9033568d60ccd",
+        "android_client_info": {
+          "package_name": "com.smartcalendar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuNCIQnnx1cchbfBphhnsHLRWwbG25cko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015628616248:android:939538013dfb793ed60ccd",
+        "android_client_info": {
+          "package_name": "com.smartcalendar.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuNCIQnnx1cchbfBphhnsHLRWwbG25cko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
