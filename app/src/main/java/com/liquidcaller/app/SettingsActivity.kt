@@ -1,6 +1,6 @@
-
 package com.liquidcaller.app
 
+import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -8,7 +8,6 @@ import android.os.Bundle
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
-import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.RadioButton
 import android.widget.RadioGroup
@@ -19,9 +18,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.bottomsheet.BottomSheetDialog
-import com.liquidcaller.app.ads.AdManager
 import com.liquidcaller.app.databinding.ActivitySettingsBinding
-import android.content.Intent
 
 class SettingsActivity : AppCompatActivity() {
 
@@ -44,18 +41,6 @@ class SettingsActivity : AppCompatActivity() {
 
         setupWindowInsets()
         setupClickListeners()
-        loadSettingsNativeAd()
-    }
-
-    // ---------------- SETTINGS NATIVE AD ----------------
-
-    private fun loadSettingsNativeAd() {
-
-        AdManager.loadNativeAd(
-            activity = this,
-            container = binding.settingsNativeAdContainer,
-            adUnitId = R.string.admob_incoming_call_native_id
-        )
     }
 
     // ---------------- WINDOW INSETS ----------------
@@ -335,18 +320,5 @@ class SettingsActivity : AppCompatActivity() {
 
     private fun dp(value: Int): Int {
         return (value * resources.displayMetrics.density).toInt()
-    }
-
-    // ---------------- DESTROY NATIVE AD ----------------
-
-    override fun onDestroy() {
-
-        if (::binding.isInitialized) {
-            AdManager.destroyNativeAd(
-                binding.settingsNativeAdContainer
-            )
-        }
-
-        super.onDestroy()
     }
 }

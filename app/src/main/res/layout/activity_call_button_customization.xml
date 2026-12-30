@@ -23,31 +23,28 @@
             android:layout_height="64dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
-
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/backButton"
-                android:layout_width="46dp"
-                android:layout_height="46dp"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
                 android:clickable="true"
                 android:focusable="true"
                 android:foreground="?attr/selectableItemBackground"
-                app:cardBackgroundColor="#25FFFFFF"
-                app:cardCornerRadius="16dp"
+                app:cardBackgroundColor="#55FFFFFF"
+                app:cardCornerRadius="15dp"
                 app:cardElevation="0dp"
-                app:strokeColor="#66FFFFFF"
+                app:strokeColor="#AAFFFFFF"
                 app:strokeWidth="1dp">
 
-                <TextView
+                <ImageView
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:gravity="center"
-                    android:text="‹"
-                    android:textColor="#FFFFFF"
-                    android:textSize="34sp"
-                    android:fontFamily="sans" />
+                    android:padding="11dp"
+                    android:src="@drawable/ic_arrow_back"
+                    android:contentDescription="Back"
+                    app:tint="#FFFFFF" />
 
             </com.google.android.material.card.MaterialCardView>
-
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
